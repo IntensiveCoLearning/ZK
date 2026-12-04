@@ -149,7 +149,7 @@ Telegram：https://t.me/LXDAO/9644
 | [zzhenhongg](https://github.com/IntensiveCoLearning/ZK/blob/main/zzhenhongg.md) | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | | |
 | [tomslark123](https://github.com/IntensiveCoLearning/ZK/blob/main/tomslark123.md) | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | | |
 | [Huowuge](https://github.com/IntensiveCoLearning/ZK/blob/main/Huowuge.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ⭕️ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ |
-| [CHENFANGC](https://github.com/IntensiveCoLearning/ZK/blob/main/CHENFANGC.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ |   | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | |
+| [CHENFANGC](https://github.com/IntensiveCoLearning/ZK/blob/main/CHENFANGC.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ |   | ⭕️ | ⭕️ | ❌ | | | | | | | | | | |
 | [jjeejj](https://github.com/IntensiveCoLearning/ZK/blob/main/jjeejj.md) | ✅ | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | |
 | [ququzone](https://github.com/IntensiveCoLearning/ZK/blob/main/ququzone.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ | ❌ | | | | |
 | [DerickIT](https://github.com/IntensiveCoLearning/ZK/blob/main/DerickIT.md) | ✅ | ✅ | ⭕️ | ⭕️ | ❌ | | | | | | | | | | | | | | | | |
@@ -163,6 +163,7 @@ Telegram：https://t.me/LXDAO/9644
 | [Prcentos](https://github.com/IntensiveCoLearning/ZK/blob/main/Prcentos.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ⭕️ | ❌ | |
 | [spn21](https://github.com/IntensiveCoLearning/ZK/blob/main/spn21.md) | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ✅ | ⭕️ | ✅ | ✅ |
 <!-- END_COMMIT_TABLE -->
+
 
 
 
